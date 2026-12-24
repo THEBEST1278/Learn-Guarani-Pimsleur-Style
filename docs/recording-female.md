@@ -345,7 +345,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b3db841a8c` | moõpa oĩ nde ryke? | moh-OHⁿ-pah oh-EEⁿ ndeh ruh-KEH? | where is your sister? (to a woman) |  |
 | `e6ed559cc9` | che jarýi | sheh jah-RUY | my grandmother |  |
 | `7093ec330f` | che ramói | sheh rah-MOY | my grandfather |  |
-| `f1cec82770` | che ména | sheh MEH-nah | my {wife/husband} |  |
+| `f1cec82770` | che ména | sheh MEH-nah | my husband |  |
 | `08d9c104a0` | amendáma | ah-meh-NDAH-mah | I'm married |  |
 | `a9f7bca973` | che angirũ | sheh ah-ngee-ROOⁿ | my friend |  |
 | `014aba83d0` | ã |  | example in the note for: my friend |  |
