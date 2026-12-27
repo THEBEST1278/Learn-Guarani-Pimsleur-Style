@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 711 recorded so far.
+For a man: these are the forms a man says. 0 of 727 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -896,3 +896,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2b5c2609a0` | guasu | gwah-SOO | name of g (letter) |  |
 | `d3803893bb` | ag̃ui | ah-NGOOY | name of g̃ (letter) |  |
 | `ffe47d123f` | óra | OH-rah | name of r (letter) |  |
+
+## Short texts
+
+| File name | Guaraní | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ca9ccd84bf` | ojepe'a | oh-jeh-peh'AH | Signs in town: Open |  |
+| `193df3fa15` | oñemboty ko ára | oh-nyeh-mboh-TUH koh AH-rah | Signs in town: Closed today |  |
+| `3f36c41f28` | ñesẽha | nyeh-SEHⁿ-hah | Signs in town: Exit |  |
+| `c39f3d634c` | báño | BAH-nyoh | Signs in town: Toilet |  |
+| `744b221847` | farmásia | fahr-MAH-see-ah | Signs in town: Pharmacy |  |
+| `7f8fa9cf41` | mba'éichapa! chediskulpa, tárdema. | mbah'AY-shah-pah! sheh-dees-kool-PAH, TAHR-deh-mah. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `ea78be36f5` | oky heta. | oh-KUH heh-TAH. | A friend who's late: It's raining a lot. |  |
+| `0b5ec4aba0` | aime kolektívope. | eye-MEH koh-lehk-TEE-voh-peh. | A friend who's late: I'm on the bus. |  |
+| `8bc1e6090e` | diez minútope ag̃uahẽta kaféme. | dee-EHZ mee-NOO-toh-peh ah-ngoo-ah-HEHⁿ-tah kah-FEH-meh. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `f01df709c7` | che vare'aiterei! jajotopáta! | sheh vah-reh'eye-teh-RAY! jah-joh-toh-PAH-tah! | A friend who's late: I'm very hungry! See you soon! |  |
+| `5e6003c093` | peteĩ ára, Ana oho ñemuháme. | peh-teh-EEⁿ AH-rah, AH-nah oh-HOH nyeh-moo-HAH-meh. | The lost wallet: One day Ana went to the market. |  |
+| `e03bb1fcc2` | sapy'a he'i: "moõpa oĩ che viyetéra?" | sah-puh'AH heh'EE: "moh-OHⁿ-pah oh-EEⁿ sheh vee-uh-eh-TEH-rah?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `c78acb474f` | ojepy'apy heta. | oh-jeh-puh'ah-PUH heh-TAH. | The lost wallet: She was very worried. |  |
+| `9e432096f4` | peteĩ kuimba'e he'i: "kóvapa nde viyetéra?" | peh-teh-EEⁿ kwee-mbah'EH heh'EE: "KOH-vah-pah ndeh vee-uh-eh-TEH-rah?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `269b173841` | "heẽ! aguyje!" he'i Ana. | "heh-EHⁿ! ah-gwuh-JEH!" heh'EE AH-nah. | The lost wallet: “Yes! Thank you!” said Ana. |  |
+| `c1d0c14f1e` | ipahápe ovy'a. "aguyje Ñandejárape!" | ee-pah-HAH-peh oh-vuh'AH. "ah-gwuh-JEH nyah-ndeh-JAH-rah-peh!" | The lost wallet: In the end she was happy. “Thank God!” |  |

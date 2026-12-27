@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 711 recorded so far.
+For a woman: these are the forms a woman says. 0 of 744 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -896,3 +896,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2b5c2609a0` | guasu | gwah-SOO | name of g (letter) |  |
 | `d3803893bb` | ag̃ui | ah-NGOOY | name of g̃ (letter) |  |
 | `ffe47d123f` | óra | OH-rah | name of r (letter) |  |
+
+## Short texts
+
+| File name | Guaraní | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ca9ccd84bf` | ojepe'a | oh-jeh-peh'AH | Signs in town: Open |  |
+| `193df3fa15` | oñemboty ko ára | oh-nyeh-mboh-TUH koh AH-rah | Signs in town: Closed today |  |
+| `3f36c41f28` | ñesẽha | nyeh-SEHⁿ-hah | Signs in town: Exit |  |
+| `c39f3d634c` | báño | BAH-nyoh | Signs in town: Toilet |  |
+| `744b221847` | farmásia | fahr-MAH-see-ah | Signs in town: Pharmacy |  |
+| `ee29ea4f67` | mba'éichapa! che réra María. | mbah'AY-shah-pah! sheh REH-rah mah-REE-ah. | María introduces herself: Hello! My name is María. |  |
+| `60fd3c790d` | aiko Paraguaýpe. | eye-KOH pah-rah-gwah-UH-peh. | María introduces herself: I live in Asunción. |  |
+| `6afe8c64ed` | areko mbohapypa ary, ha che mbo'ehára. | ah-reh-KOH mboh-hah-puh-PAH ah-RUH, hah sheh mboh'eh-HAH-rah. | María introduces herself: I'm thirty, and I'm a teacher. |  |
+| `5dc286c05c` | amendáma, ha areko mokõi mitã. | ah-meh-NDAH-mah, hah ah-reh-KOH moh-KOYⁿ mee-TAHⁿ. | María introduces herself: I'm married and I have two children. |  |
+| `ed35807bb0` | che avy'a purahéi ndive. | sheh ah-vuh'AH poo-rah-HAY ndee-VEH. | María introduces herself: I like songs. |  |
+| `0c60529704` | tereho ñemuháme. | teh-reh-HOH nyeh-moo-HAH-meh. | A shopping list: Please go to the market. |  |
+| `5ca3f24709` | ñaikotevẽ mbujape, kamby ha ryguasu rupi'a. | nyai-koh-teh-VEHⁿ mboo-jah-PEH, kah-MBUH hah ruh-gwah-SOO roo-pee'AH. | A shopping list: We need bread, milk and eggs. |  |
+| `3c1a37fb02` | ha peteĩ kilo tomáte. | hah peh-teh-EEⁿ kee-LOH toh-MAH-teh. | A shopping list: And a kilo of tomatoes. |  |
+| `37fb90ded9` | ani rejogua pira: hepyeterei. | ah-NEE reh-joh-GWAH pee-RAH: heh-puh-eh-teh-RAY. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `b94c66a2cf` | aguyje! jajotopáta ko pyhare. | ah-gwuh-JEH! jah-joh-toh-PAH-tah koh puh-hah-REH. | A shopping list: Thank you! See you this evening. |  |
+| `1340d5a665` | mba'éichapa! ko'ág̃a aime Encarnaciónpe. | mbah'AY-shah-pah! koh'AH-ngah eye-MEH ehn-kahr-nah-kee-OHN-peh. | A message from Encarnación: Hi! I'm in Encarnación now. |  |
+| `f6e4c78a5f` | peteĩha jey aju ko'ápe, ha iporãiterei. | peh-teh-EEⁿ-hah jeh-UH ah-JOO koh'AH-peh, hah ee-poh-RAIⁿ-teh-ray. | A message from Encarnación: This is my first time here, and it's very beautiful. |  |
+| `ca743d4db8` | kuehe aha muséope. | kweh-HEH ah-HAH moo-SEH-oh-peh. | A message from Encarnación: Yesterday I went to the museum. |  |
+| `64d6e76a55` | tembi'u heterei, ha ndahepýi. | teh-mbee'OO heh-teh-RAY, hah ndah-heh-PUY. | A message from Encarnación: The food is very good, and it's not expensive. |  |
+| `31f11cf7bb` | ko'ẽrõ okýta, upévare apyta hotélpe. | koh'ehⁿ-ROHⁿ oh-KUH-tah, oo-PEH-vah-reh ah-puh-TAH hoh-TEHL-peh. | A message from Encarnación: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `8a8da4d681` | rohechaga'u! | roh-heh-shah-gah'OO! | A message from Encarnación: I miss you! |  |
+| `b65c02e3ba` | mba'éichapa, che memby! mba'éichapa reime ko ára? | mbah'AY-shah-pah, sheh meh-MBUH! mbah'AY-shah-pah ray-MEH koh AH-rah? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `c41e6fc742` | nde sy he'i nde akãnundu. | ndeh suh heh'EE ndeh ah-kahⁿ-noo-NDOO. | A message from Grandma: Your mum says you have a fever. |  |
+| `b30a1e4272` | e'u te ha eke heta. | eh'OO teh hah eh-KEH heh-TAH. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `2f2e7090f8` | ani reho remba'apo ko'ẽrõ. | ah-NEE reh-HOH reh-mbah'ah-POH koh'ehⁿ-ROHⁿ. | A message from Grandma: Don't go to work tomorrow. |  |
+| `d0b024beaf` | añembo'e nderehe. | ah-nyeh-mboh'EH ndeh-reh-HEH. | A message from Grandma: I'm praying for you. |  |
+| `e3096f172b` | ekuera pya'e! Ñandejára tanderovasa! | eh-kweh-RAH puh-ah'EH! nyah-ndeh-JAH-rah tah-ndeh-roh-vah-SAH! | A message from Grandma: Get well soon. God bless you! |  |
+| `5e6003c093` | peteĩ ára, Ana oho ñemuháme. | peh-teh-EEⁿ AH-rah, AH-nah oh-HOH nyeh-moo-HAH-meh. | The lost wallet: One day Ana went to the market. |  |
+| `e03bb1fcc2` | sapy'a he'i: "moõpa oĩ che viyetéra?" | sah-puh'AH heh'EE: "moh-OHⁿ-pah oh-EEⁿ sheh vee-uh-eh-TEH-rah?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `c78acb474f` | ojepy'apy heta. | oh-jeh-puh'ah-PUH heh-TAH. | The lost wallet: She was very worried. |  |
+| `9e432096f4` | peteĩ kuimba'e he'i: "kóvapa nde viyetéra?" | peh-teh-EEⁿ kwee-mbah'EH heh'EE: "KOH-vah-pah ndeh vee-uh-eh-TEH-rah?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `269b173841` | "heẽ! aguyje!" he'i Ana. | "heh-EHⁿ! ah-gwuh-JEH!" heh'EE AH-nah. | The lost wallet: “Yes! Thank you!” said Ana. |  |
+| `c1d0c14f1e` | ipahápe ovy'a. "aguyje Ñandejárape!" | ee-pah-HAH-peh oh-vuh'AH. "ah-gwuh-JEH nyah-ndeh-JAH-rah-peh!" | The lost wallet: In the end she was happy. “Thank God!” |  |
